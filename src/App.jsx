@@ -1,4 +1,5 @@
 import "./App.css";
+import Button from "./components/Button";
 
 function Header() {
   return (
@@ -103,10 +104,6 @@ function Footer() {
     </footer>
   );
 }
-function Button(props) {
-    return <button className={props.buttonStyle}>{props.buttonText}</button>;
-  }
-  
 
 function App() {
   return (
